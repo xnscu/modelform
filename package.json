@@ -1,0 +1,63 @@
+{
+  "name": "@xnscu/modelform",
+  "version": "0.1.0",
+  "description": "Vue3 ModelForm component suite based on ant-design-vue",
+  "type": "module",
+  "main": "./dist/modelform.umd.cjs",
+  "module": "./dist/modelform.js",
+  "exports": {
+    ".": {
+      "import": "./dist/modelform.js",
+      "require": "./dist/modelform.umd.cjs"
+    },
+    "./style.css": "./dist/style.css"
+  },
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "vue": ">=3.3.0",
+    "@xnscu/ant-design-vue": ">=4.0.0",
+    "@ant-design/icons-vue": ">=6.0.0",
+    "@vueuse/core": ">=9.0.0",
+    "dayjs": ">=1.11.0"
+  },
+  "peerDependenciesMeta": {
+    "xlsx": {
+      "optional": true
+    },
+    "@tinymce/tinymce-vue": {
+      "optional": true
+    },
+    "@xnscu/tinymce": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "vue": "^3.3.13",
+    "@xnscu/ant-design-vue": "^4.2.8",
+    "@ant-design/icons-vue": "^6.1.0",
+    "@vueuse/core": "^9.6.0",
+    "@vitejs/plugin-vue": "^4.6.1",
+    "vite": "^4",
+    "dayjs": "^1.11.9"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiangnanscu/modelform.git"
+  },
+  "license": "MIT",
+  "keywords": [
+    "vue3",
+    "form",
+    "model",
+    "ant-design-vue",
+    "component"
+  ]
+}
